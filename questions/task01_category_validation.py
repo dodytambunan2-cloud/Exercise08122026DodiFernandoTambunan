@@ -26,11 +26,17 @@ Invalid category!
 # Write your solution below
 
 # Task 1: Expense Category Validation
-valid_categories = ["Food", "Transport", "Bills", "Shopping", "Entertainment"]
-category = input("Masukkan kategori pengeluaran: ").strip().capitalize()
+valid_categories = [
+    "food and beverage",
+    "transportation",
+    "payment and installation",
+    "entertainment",
+    "others"
+]
+
+category = input("Enter expense category: ").strip().lower()
 
 if category in valid_categories:
-    print("Kategori valid.")
+    print("Category accepted.")
 else:
-    print("Kategori tidak valid! Menggunakan 'Other'.")
-    category = "Other"
+    print("Invalid category!")
