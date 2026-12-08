@@ -24,3 +24,18 @@ expenses = [
 """
 
 # Write your solution below
+
+# Task 2: Record Expenses
+expenses = [
+    {"item": "Nasi Goreng", "category": "Food", "amount": 25000},
+    {"item": "KRL Commuter", "category": "Transport", "amount": 8000},
+]
+
+item_name = input("Masukkan nama pengeluaran: ").strip()
+amount = float(input("Masukkan jumlah biaya: "))
+
+expenses.append({
+    "item": item_name,
+    "category": category,
+    "amount": amount
+})
