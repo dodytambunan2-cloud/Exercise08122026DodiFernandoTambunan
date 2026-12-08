@@ -34,4 +34,3 @@ if category in valid_categories:
 else:
     print("Kategori tidak valid! Menggunakan 'Other'.")
     category = "Other"
-

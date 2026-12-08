@@ -26,16 +26,20 @@ expenses = [
 # Write your solution below
 
 # Task 2: Record Expenses
-expenses = [
-    {"item": "Nasi Goreng", "category": "Food", "amount": 25000},
-    {"item": "KRL Commuter", "category": "Transport", "amount": 8000},
-]
+expenses = []
 
-item_name = input("Masukkan nama pengeluaran: ").strip()
-amount = float(input("Masukkan jumlah biaya: "))
+for i in range(5):
+    print(f"\nExpense {i + 1}")
 
-expenses.append({
-    "item": item_name,
-    "category": category,
-    "amount": amount
-})
+    category = input("Enter category: ")
+    amount = int(input("Enter amount: "))
+
+    expense = {
+        "category": category,
+        "amount": amount
+    }
+
+    expenses.append(expense)
+
+print("\nAll expenses:")
+print(expenses)
