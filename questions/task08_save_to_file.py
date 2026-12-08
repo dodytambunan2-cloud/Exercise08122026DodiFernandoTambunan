@@ -35,3 +35,21 @@ expenses = [
 ]
 
 # Write your solution below
+
+import os
+
+expenses = [
+    {"category": "Food and Beverage", "amount": 50000},
+    {"category": "Transportation", "amount": 20000},
+    {"category": "Entertainment", "amount": 100000},
+]
+
+# Write your solution below
+
+os.makedirs("data", exist_ok=True)
+
+with open("data/expenses.txt", "w") as file:
+    for expense in expenses:
+        file.write(f"{expense['category']},{expense['amount']}\n")
+
+print("Expenses successfully saved.")
